@@ -1,0 +1,314 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0b3c5e;
+}
+
+/* Common Button */
+button {
+    width: 100px;
+    height: 50px;
+    background: linear-gradient(45deg, hsl(204, 74%, 9%), hsl(204, 86%, 40%));
+    border: none;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 1px 1px 5px #00b7c4;
+    cursor: pointer;
+}
+
+button a {
+    text-decoration: none;
+    color: white;
+}
+
+/* Section Containers */
+section {
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Hero Section */
+#container2 {
+    width: 84%;
+    margin: 5% auto;
+    padding: 40px;
+    background: linear-gradient(45deg, hsl(204, 74%, 9%), hsl(204, 86%, 40%));
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px black;
+    position: relative;
+    height: 500px;
+}
+
+/* Navbar */
+#nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#nav ul {
+    display: flex;
+    list-style: none;
+}
+
+#nav a,
+h1 {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    position: relative;
+}
+
+#nav a::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background: black;
+    transition: 0.3s;
+}
+
+#nav a:hover::after {
+    width: 100%;
+}
+
+/* Content */
+#content {
+    color: white;
+    max-width: 500px;
+    line-height: 38px;
+    position: relative;
+    top: 15%;
+    text-align: justify;
+}
+
+/* Images */
+#manimg1,
+#imgman2 {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-size: cover;
+    background-position: center;
+}
+
+#manimg1 {
+    position: absolute;
+    top: 25%;
+    right: 10%;
+    background-image: url(img/man1.jpeg);
+    box-shadow: 5px 5px 20px white;
+}
+
+#manimg1:hover {
+    opacity: 0.3;
+    transition: 0.5s;
+}
+
+#container3 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px;
+}
+
+#imgman2 {
+    background-image: url(img/man2.jpeg);
+    box-shadow: 10px 10px 10px gray;
+}
+
+#text2 {
+    max-width: 500px;
+    color: white;
+    text-align: justify;
+    line-height: 30px;
+}
+
+/* Skills Section */
+#boxes {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    padding: 50px;
+    background-color: #0b3c5e;
+    position: relative;
+    top: 15%;
+}
+
+#con{
+    background-color:#0b3c5e;
+    height: 100vh;
+}
+
+.box {
+    width: 280px;
+    padding: 20px;
+    border-radius: 20px;
+    background: linear-gradient(45deg, hsl(204, 74%, 9%), hsl(204, 86%, 40%));
+    color: white;
+    text-align: center;
+    box-shadow: 5px 5px 10px black;
+    transition: 0.4s;
+}
+
+.box li {
+    list-style: circle;
+    text-align: left;
+}
+
+.box:hover {
+    transform: translateY(-10px);
+}
+
+.box img {
+    width: 60px;
+    margin: 10px 0;
+}
+#buttonbox{
+    align-items: center;
+    text-align: center;
+    position: relative;
+    top: 20%;
+}
+
+.box .title {
+    background: black;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(70px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+#content h1,
+#content h2,
+#content p,
+button {
+    animation: fadeIn 1s ease;
+}
+/* ------------------------------------------------------------------------------------------ */
+
+#projecttitle{
+    width: 100%;
+    height: 80px;
+    background-color: #0b3c5e;
+    
+}
+
+#projecttitle h1{
+    color: #00bfff; 
+    text-shadow: 2px 2px 5px rgb(0, 0, 0);
+    text-align: center;
+    padding-top: 15px;
+}
+
+/* ------------------------------------------------------------------------------------------ */
+#glow {
+    background-color: #0b3c5e;
+    min-height: 100vh;
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: monospace;
+    
+}
+
+.slider {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0b3c5e;
+}
+
+.item {
+    position: absolute;
+    top: 3%;
+    width: 360px;
+    height: 450px;
+    text-align: justify;
+    background: linear-gradient(45deg, hsl(0, 0%, 0%), hsl(204, 88%, 43%));
+    border-radius: 30px;
+    padding: 20px;
+    transition: all 0.5s ease;
+    left: 50%;
+    transform: translateX(-50%);
+    box-shadow: inset -2px -2px 5px #0b3c5e;
+    align-items: center;
+}
+
+#pro{
+    text-align: center;
+    margin-top: 100px;
+}
+
+.item h4, .item li{
+    font-size: 15px;
+    align-items: end;
+    line-height: 30px;
+    margin-left: 10px;
+    color: white;
+}
+
+.item h2{
+    color: black;
+    text-align: center;
+    padding: 10px;
+    color: white;
+}
+
+.item img{
+    width: 320px;
+    border-radius:20px ;
+}
+
+#next, #previos {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: transparent;
+    color: white;
+    font-size: 30px;
+    border: none;
+    box-shadow: none;
+    cursor: pointer;
+    #next, #previos {
+    z-index: 1000;   /* VERY IMPORTANT */
+}
+}
+
+#previos {
+    left: 20px;
+}
+
+#next {
+    right: 20px;
+}
+
+#next, #previos {
+    z-index: 1000;
+}
